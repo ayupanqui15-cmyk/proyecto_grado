@@ -1,0 +1,190 @@
+/* Estilos específicos para la tabla de empleados */
+
+/* Mejorar la apariencia de la tabla */
+.table th {
+    background-color: #f8f9fa;
+    font-weight: 600;
+    border-top: none;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+/* Estilos para el toolbar */
+#toolbar {
+    margin-bottom: 15px;
+}
+
+/* Estilos para los botones de acción */
+.btn-group .btn {
+    margin-right: 5px;
+}
+
+/* Estilos para las imágenes en la tabla */
+.img-thumbnail {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    max-width: 50px;
+    height: auto;
+}
+
+/* Estilos para los modales */
+.modal-header {
+    background-color: #007bff;
+    color: white;
+}
+
+.modal-header .btn-close {
+    color: white;
+}
+
+/* Estilos para el preview de imágenes */
+#preview, [id^="preview_edit"] {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    max-width: 100px;
+    height: auto;
+    margin-top: 10px;
+}
+
+/* Estilos para los formularios en los modales */
+.modal-body .row {
+    margin-bottom: 15px;
+}
+
+.modal-body .label-control {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: 5px;
+}
+
+/* Estilos para los mensajes de éxito y error */
+.alert {
+    margin-bottom: 20px;
+    border-radius: 4px;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+    color: #721c24;
+}
+
+/* Estilos para la paginación */
+.pagination {
+    margin-top: 20px;
+}
+
+/* Estilos para la búsqueda */
+.fixed-table-toolbar .search {
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .table-responsive {
+        border: none;
+    }
+    
+    .btn-group .btn {
+        margin-bottom: 5px;
+        margin-right: 0;
+    }
+}
+
+/* Estilos para el breadcrumb */
+.breadcome-list {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 15px 20px;
+    margin-bottom: 20px;
+}
+
+/* Estilos para el botón de nuevo empleado en el breadcrumb */
+.modal-area-button .btn {
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+/* Mejorar la apariencia de los select */
+.select2-container--default .select2-selection--single {
+    height: 38px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+}
+
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    line-height: 36px;
+    padding-left: 12px;
+}
+
+/* Estilos para los campos de fecha */
+input[type="date"] {
+    height: 38px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    padding: 6px 12px;
+}
+
+/* Estilos para los campos de archivo */
+input[type="file"] {
+    margin-bottom: 10px;
+}
+
+/* Estilos para el contenedor de la tabla */
+.static-table-list {
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 20px;
+}
+
+/* Estilos para el encabezado de la tabla */
+.sparkline8-hd {
+    background: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 15px 20px;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Mejorar la apariencia de la tabla bootstrap-table */
+.bootstrap-table .fixed-table-container {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+.bootstrap-table .table > thead > tr > th {
+    border-bottom: 2px solid #dee2e6;
+    background-color: #f8f9fa;
+}
+
+.bootstrap-table .table > tbody > tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Estilos para el toolbar de la tabla */
+.fixed-table-toolbar {
+    padding: 10px 15px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    border-radius: 4px 4px 0 0;
+}
+
+/* Estilos para la paginación */
+.fixed-table-pagination {
+    padding: 10px 15px;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+    border-radius: 0 0 4px 4px;
+}
+
+
+
